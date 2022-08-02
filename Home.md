@@ -7,8 +7,8 @@
 - 라이브러리 : RxSwift, SwiftLint / 의존성 관리도구 : SPM
 
 ## 📚 그라운드 룰
-- [Code Convention]
-- [Commit Convention]
+- [Code Convention](https://github.com/just1103/BookFinder/wiki/Code-Convention)
+- [Commit Convention](https://github.com/just1103/BookFinder/wiki/Commit-Convention)
 
 ## 📚 Feature 및 PR 목록
 - Feature-1. 네트워크 및 목록 화면 구현
