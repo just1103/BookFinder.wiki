@@ -10,7 +10,7 @@
 - [Code Convention]
 - [Commit Convention]
 
-## Feature 및 PR 목록
+## 📚 Feature 및 PR 목록
 - Feature-1. 네트워크 및 목록 화면 구현
    - [검색키워드를 입력하면 서버 데이터를 전달받아 목록 화면에 나타냅니다.](https://github.com/just1103/BookFinder/pull/1)
 - Feature-2. 상세 화면 구현
